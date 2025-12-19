@@ -1,7 +1,5 @@
- // ============================================
+        // ============================================
         // FIREBASE CONFIGURATION
-        // ⚠️ REPLACE THIS WITH YOUR ACTUAL FIREBASE CONFIG
-        // Get it from: Firebase Console → Project Settings → Your apps
         // ============================================
         const firebaseConfig = {
         apiKey: "AIzaSyBEsEMP3IuoYd03hR-0I0VuzH3f_roKGvY",
@@ -14,7 +12,7 @@
 };
 
         // Check if config is still default
-        if (firebaseConfig.apiKey === "YOUR_ACTUAL_API_KEY_HERE") {
+        if (firebaseConfig.apiKey === "AIzaSyBEsEMP3IuoYd03hR-0I0VuzH3f_roKGvY") {
             console.error('%c⚠️ FIREBASE NOT CONFIGURED!', 'color: red; font-size: 20px; font-weight: bold;');
             console.error('%cPlease replace the firebaseConfig with your actual Firebase credentials', 'color: red; font-size: 14px;');
             console.error('%cGet them from: Firebase Console → Project Settings → Your apps', 'color: orange;');
